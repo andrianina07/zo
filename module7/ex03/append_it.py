@@ -1,0 +1,11 @@
+#!/usr/bin/env python
+
+import sys
+if len(sys.argv) == 1:
+    print("none")
+else:
+    for word in sys.argv[1:]:
+        if word.find("ism") != len(word) -3:
+            print(word + "ism")
+        """ else:
+            print(word) """
